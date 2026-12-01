@@ -1,2 +1,1 @@
-factura_021.txt: el archivo está vacío
-factura_022.txt: formato incorrecto, el archivo es demasiado corto para ser una factura
+factura_010.txt: formato incorrecto en la línea: x   Cebolla (kg)                      1.10 €
